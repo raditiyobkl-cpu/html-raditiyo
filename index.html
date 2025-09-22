@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+    <p>Please take a moment to get in touch, we will get back to you shortly.</p>
+
+    <form>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email">
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="Enter your phone number">
+        </div>
+        <div class="form-group">
+          <label for="help">How can we help you?</label>
+          <select id="help">
+            <option>Choose one</option>
+            <option>General Inquiry</option>
+            <option>Support</option>
+            <option>Feedback</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group full-width">
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Write your message..."></textarea>
+      </div>
+
+      <div class="checkbox-group">
+        <input type="checkbox" id="mailing">
+        <label for="mailing">Join our mailing list?</label>
+      </div>
+
+      <button type="submit" class="btn-submit">Send Message</button>
+    </form>
+  </div>
+</body>
+</html>
